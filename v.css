@@ -1,0 +1,19 @@
+body {
+background-color: rgb(88, 13, 13);
+
+}
+
+img {
+width: 1000px;
+
+}
+
+.btn {
+background-color: rgb(228, 135, 13);
+
+}
+
+.btn:active{
+background-color: rgb(230, 223, 212);
+
+}
